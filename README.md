@@ -1,5 +1,7 @@
-<div align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=2F81F7&vCenter=true&width=540&lines=Hi%2C+I'm+Art%C3%BAr+%E2%80%94+Full-Stack+Developer;Building+business+sims+and+web+apps;Vue+%7C+React+%7C+TypeScript+%7C+PHP+%7C+Python" alt="Typing SVG" />
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2f81f7&height=120&section=header" width="100%" alt="Header wave" />
+  <br />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=580&lines=Hi%2C+I'm+Art%C3%BAr+%E2%80%94+Full-Stack+Developer;Building+business+sims+and+web+apps;Vue+%7C+React+%7C+TypeScript+%7C+PHP+%7C+Python" alt="Typing SVG" />
 </div>
 
 Full-stack developer in Budapest. Mostly building web apps with Vue, React, TypeScript, PHP, and Python.
