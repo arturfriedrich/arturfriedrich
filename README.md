@@ -11,10 +11,9 @@ Full-stack developer in **Budapest**. Modernizing educational business simulatio
 <details open>
   <summary><b>🍺 ThirstyTuesday — Budapest Pub Map & Crawl Planner</b></summary>
   <br>
-  An interactive map of all <b>889 pubs, bars, and beer gardens</b> across Budapest's 23 districts. Built with friends so we can rate spots, track which ones we've visited, and turn pub crawls into a leaderboard sport.
+  An interactive map of all <b>889 pubs, bars, and beer gardens</b> across Budapest's 23 districts. Rate spots, track which ones you've visited, and plan pub crawls with friends.
   <br><br>
-  👉 <a href="https://thirstytuesday.com"><b>Launch App</b></a> · 
-  <a href="https://github.com/arturfriedrich/arturfriedrich/issues/new?title=Pub:+[Name]+(District+[X])&body=Why+it's+worth+visiting:"><b>Recommend a Budapest pub →</b></a>
+  👉 <a href="https://thirstytuesday.com"><b>Launch App</b></a>
 </details>
 
 <details>
@@ -40,16 +39,6 @@ Full-stack developer in **Budapest**. Modernizing educational business simulatio
     <li><b>Building:</b> LEGO Star Wars sets (send shelf space)</li>
   </ul>
 </details>
-
----
-
-### Visitor Pub Board (Live via GitHub Actions)
-
-Want to add a Budapest spot to my crawl list? **[Click here to submit a pub](https://github.com/arturfriedrich/arturfriedrich/issues/new?title=Pub:+[Name]+(District+[X])&body=Why+it's+worth+visiting:)** — an Action will automatically add it below.
-
-<!-- PUB-LIST-START -->
-- *No visitor recommendations yet — be the first to drop a spot.*
-<!-- PUB-LIST-END -->
 
 ---
 
