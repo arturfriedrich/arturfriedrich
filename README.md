@@ -1,22 +1,22 @@
-### Hi, I'm Artúr
+### Szia, I'm Artúr
 
-Full-stack developer in Budapest. Mostly building web apps with Vue, React, TypeScript, PHP, and Python.
+Full-stack developer in Budapest. By day I build business simulations; by night I map out every pub in the city and play very loud brass instruments.
 
-- **Day job:** Developing and modernizing educational business simulations at **EcoSim Kft.**
+- **Day job:** Modernizing educational business simulations at **EcoSim Kft.**
 - **Side projects:**
-  - **[ThirstyTuesday](https://thirstytuesday.com)** — A web app mapping Budapest's pubs, bars, and beer gardens for rating spots, tracking visits, and planning pub crawls with friends.
-  - **[zume.hu](https://zume.hu)** — A free, serverless resume builder with local storage persistence and PDF export.
-  - **KeshApp** — A personal finance and portfolio tracker (Vue 3, TypeScript, Express, MySQL).
-- **School:** Wrapping up an MSc in Business Informatics at Széchenyi István University (BSc in Computer Engineering).
-- **Offline:** Running, road cycling, playing tuba and drums in bands, and building LEGO sets.
+  - **[ThirstyTuesday](https://thirstytuesday.com)** — An interactive map of Budapest's 889 pubs, bars, and beer gardens. Built so my friends and I can rate spots, plan pub crawls, and turn drinking into a leaderboard sport.
+  - **[zume.hu](https://zume.hu)** — A fast, serverless resume builder that keeps your data in local storage and spits out clean PDFs.
+  - **KeshApp** — A personal finance and portfolio tracker (Vue 3, TypeScript, Express, MySQL) so I can watch my ETFs in peace.
+- **School:** Wrapping up an MSc in Business Informatics at Széchenyi István University (already survived the BSc in Computer Engineering).
+- **AFK:** Running 10ks, road cycling, playing tuba and drums in bands, and building LEGO sets I definitely don't have shelf space for.
 
 ---
 
-### Stack
+### My Toolkit
 
 **Frontend:** TypeScript, JavaScript, Vue 3, React 18, Vite, Bootstrap 5  
 **Backend & DB:** PHP, Node.js, Express, Python, MySQL  
-**Tools:** Playwright, Git, GitHub Actions, GitLab CI, Vercel
+**Ship & Test:** Playwright, Git, GitHub Actions, GitLab CI, Vercel
 
 ---
 
